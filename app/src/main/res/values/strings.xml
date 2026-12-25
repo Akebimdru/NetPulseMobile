@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NetPulse</string>
+    <string name="vpn_channel_name">실시간 패킷 캡처</string>
+    <string name="vpn_channel_description">로컬 VPN 인터페이스를 통한 실시간 네트워크 패킷 헤더 진단 알림</string>
+    <string name="vpn_notification_title">NetPulse 패킷 모니터링 실행 중</string>
+    <string name="vpn_notification_text">로컬 VPN을 통해 L3~L7 패킷 흐름을 실시간으로 수집하고 있습니다.</string>
+    <string name="vpn_action_stop">캡처 중지</string>
+</resources>

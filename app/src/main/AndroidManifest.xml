@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- 필수: 실시간 패킷 포워딩 및 공인 IP 조회를 위한 네트워크 접근 -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <!-- 필수: 다중 네트워크(Wi-Fi/Cellular/Ethernet) 연결 및 라우팅 전환 감지 -->
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <!-- 필수: Wi-Fi 인터페이스 상태, 링크 속도, 주파수 및 신호 세기 조회 -->
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
+
+    <!-- 필수(실기기 VPN 캡처): 백그라운드 패킷 캡처 유지를 위한 포그라운드 서비스 -->
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+    <!-- 필수(Android 14 / API 34+): 로컬 VPN 진단용 specialUse 포그라운드 서비스 타입 -->
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_SPECIAL_USE" />
+
+    <!-- 런타임 권한(Android 13 / API 33+): 포그라운드 VPN 캡처 상태 알림 표시 -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+    <!-- 선택 런타임 권한: Wi-Fi SSID / BSSID(공유기 AP MAC) 조회 -->
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+
+    <!-- 선택 런타임 권한(Android 13 / API 33+): 근거리 Wi-Fi 연결 및 AP 메타데이터 조회 -->
+    <uses-permission android:name="android.permission.NEARBY_WIFI_DEVICES" />
+
+    <!-- 선택 런타임 권한: 셀룰러 무선 접속 방식(5G NR / LTE / WCDMA 등) 판별 -->
+    <uses-permission android:name="android.permission.READ_PHONE_STATE" />
+
+    <!-- 선택 권한: 장시간 패킷 캡처 중 Doze/절전 모드에 의한 서비스 중단 방지 -->
+    <uses-permission android:name="android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS" />
+
+    <application
+        android:allowBackup="true"
+        android:icon="@drawable/ic_stat_netpulse"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.NetPulse">
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:launchMode="singleTop"
+            android:theme="@style/Theme.NetPulse">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <service
+            android:name=".platform.PacketCaptureVpnService"
+            android:exported="false"
+            android:foregroundServiceType="specialUse"
+            android:permission="android.permission.BIND_VPN_SERVICE">
+            <intent-filter>
+                <action android:name="android.net.VpnService" />
+            </intent-filter>
+            <property
+                android:name="android.app.PROPERTY_SPECIAL_USE_FGS_SUBTYPE"
+                android:value="Local VPN network packet header inspection and diagnostics" />
+        </service>
+    </application>
+
+</manifest>

@@ -1,0 +1,26 @@
+# Gradle & Kotlin caches
+.gradle/
+.kotlin/
+build/
+*/build/
+!gradle/wrapper/gradle-wrapper.jar
+
+# Android Studio / IntelliJ
+local.properties
+.idea/
+*.iml
+.cxx/
+captures/
+.externalNativeBuild/
+
+# Build outputs
+*.apk
+*.ap_
+*.aab
+*.dex
+*.class
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
