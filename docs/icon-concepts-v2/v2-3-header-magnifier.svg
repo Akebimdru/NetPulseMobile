@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 108 108" role="img" aria-labelledby="title desc">
+  <title id="title">NetPulse · Header Dissector Magnifier</title>
+  <desc id="desc">A packet enters a magnifying inspection lens, revealing four colored header stripes on its packet card.</desc>
+  <defs>
+    <linearGradient id="canvas" x1="0" y1="0" x2="108" y2="108" gradientUnits="userSpaceOnUse"><stop stop-color="#121E30"/><stop offset="1" stop-color="#09111F"/></linearGradient>
+  </defs>
+  <g id="background"><path d="M0 0H108V108H0Z" fill="url(#canvas)"/></g>
+  <g id="foreground" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M67 67L74 74" fill="none" stroke="#65D6FF" stroke-width="7"/>
+    <circle cx="51" cy="51" r="22" fill="#121E30" stroke="#65D6FF" stroke-width="4"/>
+    <path d="M42 39H62Q65 39 65 42V62Q65 65 62 65H42Q39 65 39 62V42Q39 39 42 39Z" fill="#09111F" stroke="#DFE8F5" stroke-width="2.5"/>
+    <path d="M45 44H59" stroke="#FFBE75" stroke-width="3.5"/>
+    <path d="M45 49H59" stroke="#65D6FF" stroke-width="3.5"/>
+    <path d="M45 54H59" stroke="#B7A0FF" stroke-width="3.5"/>
+    <path d="M45 59H59" stroke="#72E1B3" stroke-width="3.5"/>
+    <path d="M36 32L44 40" fill="none" stroke="#09111F" stroke-width="8"/>
+    <path d="M36 32L44 40M44 33V40H37" fill="none" stroke="#72E1B3" stroke-width="3.5"/>
+  </g>
+</svg>

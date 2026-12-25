@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 108 108" role="img" aria-labelledby="title desc">
+  <title id="title">NetPulse · Layer Stack Pulse</title>
+  <desc id="desc">Four OSI layer prisms crossed by a live bidirectional packet pulse on dark slate.</desc>
+  <defs>
+    <linearGradient id="canvas" x1="0" y1="0" x2="108" y2="108" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#121E30"/><stop offset="1" stop-color="#09111F"/>
+    </linearGradient>
+    <linearGradient id="pulse" x1="54" y1="28" x2="54" y2="78" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#72E1B3"/><stop offset="0.5" stop-color="#65D6FF"/><stop offset="1" stop-color="#FFBE75"/>
+    </linearGradient>
+  </defs>
+  <g id="background"><path fill="url(#canvas)" d="M0 0H108V108H0Z"/></g>
+  <g id="foreground" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M29 66L54 53L79 66L54 79Z" fill="#FFBE75" fill-opacity="0.17" stroke="#FFBE75" stroke-width="3"/>
+    <path d="M29 58L54 45L79 58L54 71Z" fill="#65D6FF" fill-opacity="0.17" stroke="#65D6FF" stroke-width="3"/>
+    <path d="M29 50L54 37L79 50L54 63Z" fill="#B7A0FF" fill-opacity="0.17" stroke="#B7A0FF" stroke-width="3"/>
+    <path d="M29 42L54 29L79 42L54 55Z" fill="#72E1B3" fill-opacity="0.2" stroke="#72E1B3" stroke-width="3"/>
+    <path d="M54 28V42L61 48L47 55L54 61V78" fill="none" stroke="#09111F" stroke-width="8"/>
+    <path d="M54 28V42L61 48L47 55L54 61V78" fill="none" stroke="url(#pulse)" stroke-width="3.5"/>
+    <path d="M49 33L54 28L59 33M49 73L54 78L59 73" fill="none" stroke="url(#pulse)" stroke-width="3.5"/>
+  </g>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 108 108" role="img" aria-labelledby="title desc">
+  <title id="title">NetPulse · Inbound Header Stack Receiver</title>
+  <desc id="desc">A downward receiver funnels packets into segmented header rows, highlighting the selected IP layer.</desc>
+  <defs>
+    <linearGradient id="canvas" x1="0" y1="0" x2="108" y2="108" gradientUnits="userSpaceOnUse"><stop stop-color="#121E30"/><stop offset="1" stop-color="#09111F"/></linearGradient>
+  </defs>
+  <g id="background"><path d="M0 0H108V108H0Z" fill="url(#canvas)"/></g>
+  <g id="foreground" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M36 44V71Q36 77 42 77H66Q72 77 72 71V44" fill="#121E30" stroke="#DFE8F5" stroke-width="3.5"/>
+    <path d="M54 26V41M42 31L54 42L66 31" fill="none" stroke="#72E1B3" stroke-width="4.5"/>
+    <path d="M44 49H49M55 49H64" stroke="#FFBE75" stroke-width="4"/>
+    <path d="M41 57H67" stroke="#65D6FF" stroke-opacity="0.18" stroke-width="10"/>
+    <path d="M44 57H54M60 57H64" stroke="#65D6FF" stroke-width="4.5"/>
+    <path d="M44 65H48M54 65H64" stroke="#B7A0FF" stroke-width="4"/>
+    <path d="M44 72H55M61 72H64" stroke="#72E1B3" stroke-width="3"/>
+  </g>
+</svg>

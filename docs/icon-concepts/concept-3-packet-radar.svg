@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 108 108" role="img" aria-labelledby="title desc">
+  <title id="title">NetPulse · Packet Inspector Lens</title>
+  <desc id="desc">Four bold OSI color arcs surround a packet diamond and opposing flow chevrons inside a telemetry aperture.</desc>
+  <defs>
+    <linearGradient id="canvas" x1="0" y1="0" x2="108" y2="108" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#121E30"/><stop offset="1" stop-color="#09111F"/>
+    </linearGradient>
+    <linearGradient id="packet" x1="40" y1="40" x2="68" y2="68" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#65D6FF" stop-opacity="0.25"/><stop offset="1" stop-color="#72E1B3" stop-opacity="0.08"/>
+    </linearGradient>
+  </defs>
+  <g id="background"><path fill="url(#canvas)" d="M0 0H108V108H0Z"/></g>
+  <g id="foreground" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M58.38 26.34A28 28 0 0 1 81.66 49.62" fill="none" stroke="#72E1B3" stroke-width="5"/>
+    <path d="M81.66 58.38A28 28 0 0 1 58.38 81.66" fill="none" stroke="#B7A0FF" stroke-width="5"/>
+    <path d="M49.62 81.66A28 28 0 0 1 26.34 58.38" fill="none" stroke="#65D6FF" stroke-width="5"/>
+    <path d="M26.34 49.62A28 28 0 0 1 49.62 26.34" fill="none" stroke="#FFBE75" stroke-width="5"/>
+    <path d="M54 34L74 54L54 74L34 54Z" fill="url(#packet)" stroke="#65D6FF" stroke-width="2.5"/>
+    <path d="M49 63V47M44 52L49 47L54 52" fill="none" stroke="#FFBE75" stroke-width="3.5"/>
+    <path d="M59 45V61M54 56L59 61L64 56" fill="none" stroke="#72E1B3" stroke-width="3.5"/>
+  </g>
+</svg>

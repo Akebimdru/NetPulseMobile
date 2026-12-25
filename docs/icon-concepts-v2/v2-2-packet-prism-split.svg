@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 108 108" role="img" aria-labelledby="title desc">
+  <title id="title">NetPulse · Inbound Packet Header Prism</title>
+  <desc id="desc">An incoming packet descends into an analyzer prism and separates into four OSI header slices below.</desc>
+  <defs>
+    <linearGradient id="canvas" x1="0" y1="0" x2="108" y2="108" gradientUnits="userSpaceOnUse"><stop stop-color="#121E30"/><stop offset="1" stop-color="#09111F"/></linearGradient>
+    <linearGradient id="prism" x1="54" y1="35" x2="54" y2="55" gradientUnits="userSpaceOnUse"><stop stop-color="#65D6FF" stop-opacity="0.26"/><stop offset="1" stop-color="#65D6FF" stop-opacity="0.06"/></linearGradient>
+  </defs>
+  <g id="background"><path d="M0 0H108V108H0Z" fill="url(#canvas)"/></g>
+  <g id="foreground" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M32 45L54 35L76 45L54 55Z" fill="url(#prism)" stroke="#DFE8F5" stroke-width="3"/>
+    <path d="M54 25V43M48 37L54 43L60 37" fill="none" stroke="#72E1B3" stroke-width="4.5"/>
+    <path d="M44 58H64" stroke="#FFBE75" stroke-width="4.5"/>
+    <path d="M40 65H68" stroke="#65D6FF" stroke-width="4.5"/>
+    <path d="M36 72H72" stroke="#B7A0FF" stroke-width="4.5"/>
+    <path d="M40 79H68" stroke="#72E1B3" stroke-width="4.5"/>
+  </g>
+</svg>

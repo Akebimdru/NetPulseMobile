@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 108 108" role="img" aria-labelledby="title desc">
+  <title id="title">NetPulse · Geometric N-Pulse Monogram</title>
+  <desc id="desc">An N-shaped pair of mint inbound and amber outbound packet lanes bridged by a luminous cyan diagonal pulse.</desc>
+  <defs>
+    <linearGradient id="canvas" x1="0" y1="0" x2="108" y2="108" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#121E30"/><stop offset="1" stop-color="#09111F"/>
+    </linearGradient>
+    <linearGradient id="bridge" x1="36" y1="34" x2="72" y2="74" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#72E1B3"/><stop offset="0.35" stop-color="#65D6FF"/><stop offset="0.7" stop-color="#65D6FF"/><stop offset="1" stop-color="#FFBE75"/>
+    </linearGradient>
+  </defs>
+  <g id="background"><path fill="url(#canvas)" d="M0 0H108V108H0Z"/></g>
+  <g id="foreground" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M36 34L48 49L54 46L58 59L72 74" fill="none" stroke="#65D6FF" stroke-opacity="0.14" stroke-width="12"/>
+    <path d="M36 34L48 49L54 46L58 59L72 74" fill="none" stroke="url(#bridge)" stroke-width="6"/>
+    <path d="M36 34V73" fill="none" stroke="#72E1B3" stroke-width="7"/>
+    <path d="M29 67L36 75L43 67Z" fill="#72E1B3"/>
+    <path d="M72 74V35" fill="none" stroke="#FFBE75" stroke-width="7"/>
+    <path d="M65 41L72 33L79 41Z" fill="#FFBE75"/>
+  </g>
+</svg>

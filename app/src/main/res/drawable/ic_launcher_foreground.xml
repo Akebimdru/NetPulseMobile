@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Phone body with open top entry -->
+    <path
+        android:fillColor="#FF121E30"
+        android:pathData="M44,32H42Q37,32 37,37V73Q37,79 43,79H65Q71,79 71,73V37Q71,32 66,32H64"
+        android:strokeColor="#FFDFE8F5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="3.5" />
+    <!-- Inbound downward packet arrow -->
+    <path
+        android:pathData="M54,25V40M48,34L54,40L60,34"
+        android:strokeColor="#FF72E1B3"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="4" />
+    <!-- L2 Amber header bar -->
+    <path
+        android:pathData="M45,47H63"
+        android:strokeColor="#FFFFBE75"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="4.5" />
+    <!-- L3 Cyan header bar -->
+    <path
+        android:pathData="M45,54H63"
+        android:strokeColor="#FF65D6FF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="4.5" />
+    <!-- L4 Lavender header bar -->
+    <path
+        android:pathData="M45,61H63"
+        android:strokeColor="#FFB7A0FF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="4.5" />
+    <!-- L7 Mint header bar -->
+    <path
+        android:pathData="M45,68H63"
+        android:strokeColor="#FF72E1B3"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="4.5" />
+    <!-- Subtle vertical scan beam -->
+    <path
+        android:pathData="M60,44V70"
+        android:strokeAlpha="0.16"
+        android:strokeColor="#FFDFE8F5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="5" />
+    <!-- Bottom gesture indicator -->
+    <path
+        android:pathData="M51,74H57"
+        android:strokeColor="#FFDFE8F5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="2.5" />
+</vector>
